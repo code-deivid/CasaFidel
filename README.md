@@ -202,13 +202,6 @@ Output folder:  dist
 
 Las fotografías que utiliza la web se sirven desde `public/images/fotos/`, y Vite las copia a la versión de producción.
 
-## Pendiente antes de considerar definitiva la web
-
-- [ ] Confirmar que los precios de la carta siguen vigentes.
-- [ ] Aclarar la denominación de «solomillo francés» para revisar su traducción.
-- [ ] Revisar lingüísticamente los textos en inglés, portugués y francés.
-- [ ] Configurar el dominio definitivo en `src/data/site.ts` cuando corresponda.
-- [ ] Preparar una imagen Open Graph si se quiere una vista previa personalizada al compartir la URL.
 
 ## Contacto y enlaces
 
